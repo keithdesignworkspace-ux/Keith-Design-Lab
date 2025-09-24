@@ -1,25 +1,26 @@
+
 import React, { useState, useCallback, useEffect, useRef } from 'react';
 
 // Data for the carousel slides
 const slides = [
   {
-    image: 'https://i.pinimg.com/1200x/52/ea/e0/52eae01c5017d20af40a7d8a4242de18.jpg',
+    image: 'https://picsum.photos/seed/arometh/800/600',
     title: 'AROMETH - Brand Identity',
   },
   {
-    image: 'https://i.pinimg.com/originals/3c/e1/8f/3ce18fc6d67c415833eb9f6f724b3185.jpg',
+    image: 'https://picsum.photos/seed/techflow/800/600',
     title: 'TechFlow - SAAS Platform',
   },
   {
-    image: 'https://i.pinimg.com/1200x/3c/e3/80/3ce3801a85816ae17a63a1faf3c4f56d.jpg',
+    image: 'https://picsum.photos/seed/ember/800/600',
     title: 'Ember - E-commerce',
   },
   {
-    image: 'https://i.pinimg.com/1200x/38/13/d4/3813d4f7db3bff39a6484534ed746850.jpg',
+    image: 'https://picsum.photos/seed/momentum/800/600',
     title: 'Momentum - Mobile App',
   },
   {
-    image: 'https://i.pinimg.com/1200x/97/2f/31/972f31f9b9a189563617143b977ec09c.jpg',
+    image: 'https://picsum.photos/seed/innovate/800/600',
     title: 'Innovate Co - Startup Hub',
   }
 ];

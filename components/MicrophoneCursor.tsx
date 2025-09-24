@@ -1,3 +1,4 @@
+
 import React, { useState, useEffect } from 'react';
 
 const MicrophoneCursor: React.FC = () => {
@@ -39,7 +40,7 @@ const MicrophoneCursor: React.FC = () => {
       {/* Centering the icon on the cursor tip */}
       <div className="relative" style={{ transform: 'translate(-50%, -50%)' }}>
         <div
-          className="w-2 h-2"
+          className="w-3 h-3 rounded-full"
           style={{ backgroundColor: '#fb923c' }}
         />
       </div>

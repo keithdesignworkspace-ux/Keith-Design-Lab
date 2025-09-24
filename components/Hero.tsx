@@ -6,7 +6,7 @@ const Hero = forwardRef<HTMLDivElement>((props, ref) => {
     <div ref={ref} className="text-center text-white z-10 relative mt-16">
       <h1 className="text-4xl sm:text-5xl md:text-7xl font-extrabold tracking-tighter leading-none">
         <span 
-          className="block opacity-0 animate-fade-slide-in text-orange-700" 
+          className="block opacity-0 animate-fade-slide-in text-orange-500" 
           style={{ 
             animationDelay: '0.8s',
           }}
@@ -14,7 +14,7 @@ const Hero = forwardRef<HTMLDivElement>((props, ref) => {
           USER-FOCUSED.
         </span>
         <span 
-          className="block opacity-0 animate-fade-slide-in text-orange-700" 
+          className="block opacity-0 animate-fade-slide-in text-orange-500" 
           style={{ 
             animationDelay: '1.0s',
           }}
