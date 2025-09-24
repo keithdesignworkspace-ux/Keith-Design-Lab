@@ -1,0 +1,79 @@
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "next-themes": "https://aistudiocdn.com/next-themes@^0.4.6"
+  }
+}
+</script>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,100..1000&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: 'DM Sans', sans-serif;
+        background-color: #060606;
+        color: #E5E7EB; /* Default text color (gray-200) */
+      }
+      body, button, a {
+        cursor: none !important;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['DM Sans', 'sans-serif'],
+            },
+            keyframes: {
+              'gradient-x': {
+                '0%, 100%': { backgroundPosition: '0% 50%' },
+                '50%': { backgroundPosition: '100% 50%' },
+              },
+              'float': {
+                '0%, 100%': { transform: 'translateY(0px)' },
+                '50%': { transform: 'translateY(-6px)' },
+              },
+              'float-sway': {
+                '0%':   { transform: 'translate(0px, 0px)' },
+                '25%':  { transform: 'translate(2px, -3px)' },
+                '50%':  { transform: 'translate(0px, -6px)' },
+                '75%':  { transform: 'translate(-2px, -3px)' },
+                '100%': { transform: 'translate(0px, 0px)' },
+              },
+              'fade-slide-in': {
+                'from': { opacity: '0', transform: 'translateY(-10px)' },
+                'to': { opacity: '1', transform: 'translateY(0)' },
+              },
+              'fade-slide-up': {
+                'from': { opacity: '0', transform: 'translateY(10px)' },
+                'to': { opacity: '1', transform: 'translateY(0)' },
+              }
+            },
+            animation: {
+              'gradient-x': 'gradient-x 20s ease infinite',
+              'float': 'float 5s ease-in-out infinite',
+              'float-sway': 'float-sway 6s ease-in-out infinite',
+              'fade-slide-in': 'fade-slide-in 0.5s ease-out forwards',
+              'fade-slide-up': 'fade-slide-up 0.6s ease-out forwards',
+            },
+          }
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
